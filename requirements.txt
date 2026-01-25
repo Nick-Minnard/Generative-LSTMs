@@ -1,0 +1,4 @@
+numpy
+notebook
+py_midicsv
+tensorflow[and-cuda]

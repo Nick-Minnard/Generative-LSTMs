@@ -1,0 +1,65 @@
+############################################################
+# Global ignores
+############################################################
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Editors / OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+############################################################
+# Project-specific ignores (heavy data/artifacts)
+############################################################
+# Keep local data and artifacts but don't track them
+/Datasets/
+/Models/
+/Soundfonts/
+/VictorVectorUtils/
+/Modern_GUI_PyDracula_PySide6_or_PyQt6-master/
+/Encodings/
+
+# MIDI outputs except small demo samples
+/Encoding/*.mid
+!Encoding/sample.mid
+
+# Large binary safety
+*.h5
+*.sf2
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.whl
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
